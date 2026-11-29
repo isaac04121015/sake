@@ -1,4 +1,4 @@
-Match report (generated 2026-11-28T21:31:13.023094+00:00)
+Match report (generated 2026-11-29T21:33:15.056118+00:00)
 Mode: all
 ============================================================
 Sakenowa total: 1744 breweries / 3309 brands
