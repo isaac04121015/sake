@@ -2147,11 +2147,6 @@
       "breweryId": 321
     },
     {
-      "id": 460,
-      "name": "有磯",
-      "breweryId": 322
-    },
-    {
       "id": 461,
       "name": "播州",
       "breweryId": 323
@@ -5293,8 +5288,8 @@
     },
     {
       "id": 1234,
-      "name": "曙",
-      "breweryId": 799
+      "name": "有磯曙",
+      "breweryId": 322
     },
     {
       "id": 1235,
@@ -12638,7 +12633,7 @@
     },
     {
       "id": 3581,
-      "name": "大嶺",
+      "name": "Ohmine",
       "breweryId": 1326
     },
     {
@@ -14135,11 +14130,6 @@
       "id": 4128,
       "name": "電光石火",
       "breweryId": 1384
-    },
-    {
-      "id": 4132,
-      "name": "Ohmine Junmai",
-      "breweryId": 1326
     },
     {
       "id": 4138,
@@ -16545,6 +16535,71 @@
       "id": 128079,
       "name": "山荘",
       "breweryId": 1532
+    },
+    {
+      "id": 129603,
+      "name": "灘菊",
+      "breweryId": 1380
+    },
+    {
+      "id": 129604,
+      "name": "六歓",
+      "breweryId": 1645
+    },
+    {
+      "id": 129605,
+      "name": "初陣",
+      "breweryId": 1559
+    },
+    {
+      "id": 129608,
+      "name": "Maison Aoi",
+      "breweryId": 293
+    },
+    {
+      "id": 129609,
+      "name": "百年櫻",
+      "breweryId": 1844
+    },
+    {
+      "id": 129610,
+      "name": "髙尾の天狗",
+      "breweryId": 1041
+    },
+    {
+      "id": 129612,
+      "name": "武の井",
+      "breweryId": 1052
+    },
+    {
+      "id": 129614,
+      "name": "SHIMANTO",
+      "breweryId": 1406
+    },
+    {
+      "id": 129617,
+      "name": "龍の尾",
+      "breweryId": 1591
+    },
+    {
+      "id": 129618,
+      "name": "ぷくぷくホップ",
+      "breweryId": 1950
+    },
+    {
+      "id": 129621,
+      "name": "川口納豆",
+      "breweryId": 1084
+    },
+    {
+      "id": 129622,
+      "name": "あかとんぼ",
+      "breweryId": 1168
+    },
+    {
+      "id": 129639,
+      "name": "itteki(一擲)",
+      "breweryId": 1951
     }
   ]
 }
