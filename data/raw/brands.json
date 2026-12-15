@@ -16600,6 +16600,26 @@
       "id": 129639,
       "name": "itteki(一擲)",
       "breweryId": 1951
+    },
+    {
+      "id": 129741,
+      "name": "男女川",
+      "breweryId": 1756
+    },
+    {
+      "id": 129742,
+      "name": "すてら",
+      "breweryId": 1756
+    },
+    {
+      "id": 129743,
+      "name": "神仙",
+      "breweryId": 1756
+    },
+    {
+      "id": 129744,
+      "name": "四喜佳",
+      "breweryId": 1756
     }
   ]
 }

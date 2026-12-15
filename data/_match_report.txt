@@ -1,5 +1,5 @@
-Match report (generated 2026-12-14T04:48:51.215879+00:00)
+Match report (generated 2026-12-15T11:09:58.059153+00:00)
 Mode: all
 ============================================================
-Sakenowa total: 1746 breweries / 3320 brands
-Produced: 1698 breweries / 3061 products
+Sakenowa total: 1746 breweries / 3324 brands
+Produced: 1698 breweries / 3065 products
