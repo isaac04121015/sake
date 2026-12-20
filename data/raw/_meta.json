@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19T18:05:21.510091+00:00",
+  "fetched_at": "2026-12-20T18:08:17.210139+00:00",
   "endpoints": {
     "areas": {
       "count": 48,
@@ -14,7 +14,7 @@
       "file": "brands.json"
     },
     "flavor-charts": {
-      "count": 1433,
+      "count": 1432,
       "file": "flavor-charts.json"
     },
     "flavor-tags": {
@@ -22,7 +22,7 @@
       "file": "flavor-tags.json"
     },
     "brand-flavor-tags": {
-      "count": 3075,
+      "count": 3076,
       "file": "brand-flavor-tags.json"
     },
     "rankings": {
