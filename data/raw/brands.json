@@ -4508,7 +4508,7 @@
     },
     {
       "id": 967,
-      "name": "純天山",
+      "name": "天山",
       "breweryId": 750
     },
     {
@@ -16630,6 +16630,56 @@
       "id": 129931,
       "name": "銚子の誉",
       "breweryId": 1483
+    },
+    {
+      "id": 130252,
+      "name": "庵",
+      "breweryId": 633
+    },
+    {
+      "id": 130253,
+      "name": "花風",
+      "breweryId": 1883
+    },
+    {
+      "id": 130254,
+      "name": "黒笹",
+      "breweryId": 233
+    },
+    {
+      "id": 130255,
+      "name": "森ノ酒",
+      "breweryId": 1952
+    },
+    {
+      "id": 130256,
+      "name": "三六〇",
+      "breweryId": 324
+    },
+    {
+      "id": 130257,
+      "name": "丹誠",
+      "breweryId": 1635
+    },
+    {
+      "id": 130259,
+      "name": "多島海",
+      "breweryId": 1031
+    },
+    {
+      "id": 130260,
+      "name": "多島海",
+      "breweryId": 676
+    },
+    {
+      "id": 130261,
+      "name": "天宮",
+      "breweryId": 118
+    },
+    {
+      "id": 130262,
+      "name": "UO",
+      "breweryId": 314
     }
   ]
 }
