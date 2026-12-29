@@ -1,4 +1,4 @@
-Spec fetch failures (generated 2026-12-28T23:38:49.305305+00:00)
+Spec fetch failures (generated 2026-12-29T21:02:49.717993+00:00)
 ============================================================
 金滴酒造 / 新十津川: no_website
 金滴酒造 / 金滴彗星: no_website
